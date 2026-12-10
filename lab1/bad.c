@@ -1,0 +1,2 @@
+// Output: bad
+int main( { }
